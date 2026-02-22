@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1">
+    <path
+       id="rect1"
+       style="fill:#0078d7;stroke-width:5.93979;stroke-linecap:round;stroke-linejoin:round"
+       d="M 86.449265,8 H 425.55074 C 469.01163,8 504,42.988372 504,86.449265 V 425.55074 C 504,469.01163 469.01163,504 425.55074,504 H 86.449265 C 42.988372,504 8,469.01163 8,425.55074 V 86.449265 C 8,42.988372 42.988372,8 86.449265,8 Z" />
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-weight:bold;font-size:512px;line-height:1.1;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu Bold Italic';text-align:center;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#0078d7;fill-opacity:1;stroke-width:5.00001;stroke-linecap:round;stroke-linejoin:round"
+       x="244.5"
+       y="394.5"
+       id="text1"><tspan
+         id="tspan1"
+         x="244.5"
+         y="394.5"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:512px;font-family:'Segoe UI Emoji';-inkscape-font-specification:'Segoe UI Emoji';fill:#ffffff;fill-opacity:1">:(</tspan></text>
+  </g>
+</svg>
